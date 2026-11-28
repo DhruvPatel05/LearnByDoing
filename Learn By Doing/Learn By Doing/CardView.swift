@@ -29,6 +29,7 @@ struct CardView: View {
             .offset(y:-218)
             Button(action: {
                 print("Button was tapped.")
+                playSound(sound: "sound-chime", type: "mp3")
             }) {
                 HStack {
                     Text(card.callToAction.uppercased())
@@ -45,6 +46,7 @@ struct CardView: View {
                 .clipShape(Capsule())
                 .shadow(color: Color("ColorShadow"),radius: 6,x:0,y:3)
             }
+            .offset(y:210)
         }
         .frame(width: 335,height:545)
         .background(LinearGradient(gradient: Gradient(colors: card.gradientColors), startPoint: .top, endPoint: .bottom))
