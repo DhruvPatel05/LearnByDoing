@@ -11,6 +11,8 @@ struct CardView: View {
     // MARK: - PROPERTIES
     var card:Card
     @State private var fadeIn: Bool = false
+    @State private var moveDownward: Bool = false
+
     // MARK: - BODY
     var body: some View {
         ZStack{
@@ -27,7 +29,7 @@ struct CardView: View {
                     .foregroundColor(Color.white)
                     .italic()
             }
-            .offset(y:-218)
+            .offset(y:moveDownward ? -218 : -300)
             Button(action: {
                 print("Button was tapped.")
                 playSound(sound: "sound-chime", type: "mp3")
@@ -57,6 +59,10 @@ struct CardView: View {
             withAnimation(.linear(duration: 1.2)) {
                 self.fadeIn.toggle()
             }
+            withAnimation(.linear(duration: 0.8)) {
+                self.moveDownward.toggle()
+                }
+            
         }
     }
 }
