@@ -10,11 +10,12 @@ import SwiftUI
 struct CardView: View {
     // MARK: - PROPERTIES
     var card:Card
+    @State private var fadeIn: Bool = false
     // MARK: - BODY
     var body: some View {
         ZStack{
             Image(card.imageName)
-            
+                .opacity(fadeIn ? 1.0 : 0.0)
             VStack {
                 Text(card.title)
                     .font(.largeTitle)
@@ -52,6 +53,11 @@ struct CardView: View {
         .background(LinearGradient(gradient: Gradient(colors: card.gradientColors), startPoint: .top, endPoint: .bottom))
         .cornerRadius(16)
         .shadow(radius:8)
+        .onAppear() {
+            withAnimation(.linear(duration: 1.2)) {
+                self.fadeIn.toggle()
+            }
+        }
     }
 }
 
