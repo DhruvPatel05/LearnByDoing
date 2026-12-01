@@ -12,6 +12,7 @@ struct CardView: View {
     var card:Card
     @State private var fadeIn: Bool = false
     @State private var moveDownward: Bool = false
+    @State private var moveUpward: Bool = false
 
     // MARK: - BODY
     var body: some View {
@@ -49,7 +50,7 @@ struct CardView: View {
                 .clipShape(Capsule())
                 .shadow(color: Color("ColorShadow"),radius: 6,x:0,y:3)
             }
-            .offset(y:210)
+            .offset(y:moveUpward ? 210 : 300)
         }
         .frame(width: 335,height:545)
         .background(LinearGradient(gradient: Gradient(colors: card.gradientColors), startPoint: .top, endPoint: .bottom))
@@ -61,6 +62,8 @@ struct CardView: View {
             }
             withAnimation(.linear(duration: 0.8)) {
                 self.moveDownward.toggle()
+                self.moveUpward.toggle()
+
                 }
             
         }
