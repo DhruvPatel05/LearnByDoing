@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FCE2A3A730BFCA89000E2A0D /* stickers.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FCE2A3A030BFCA87000E2A0D /* stickers.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		FCE2A36C30A6D118000E2A0D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,13 +25,45 @@
 			remoteGlobalIDString = FCE2A35D30A6D115000E2A0D;
 			remoteInfo = "Learn By Doing";
 		};
+		FCE2A3A530BFCA89000E2A0D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FCE2A35630A6D115000E2A0D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FCE2A39F30BFCA87000E2A0D;
+			remoteInfo = stickers;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		FCE2A3AC30BFCA89000E2A0D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FCE2A3A730BFCA89000E2A0D /* stickers.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		FCE2A35E30A6D115000E2A0D /* Learn By Doing.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Learn By Doing.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		FCE2A36B30A6D118000E2A0D /* Learn By DoingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Learn By DoingTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		FCE2A37530A6D118000E2A0D /* Learn By DoingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Learn By DoingUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FCE2A3A030BFCA87000E2A0D /* stickers.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = stickers.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		FCE2A3A830BFCA89000E2A0D /* Exceptions for "stickers" folder in "stickers" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = FCE2A39F30BFCA87000E2A0D /* stickers */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		FCE2A36030A6D115000E2A0D /* Learn By Doing */ = {
@@ -43,6 +79,14 @@
 		FCE2A37830A6D118000E2A0D /* Learn By DoingUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "Learn By DoingUITests";
+			sourceTree = "<group>";
+		};
+		FCE2A3A130BFCA87000E2A0D /* stickers */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FCE2A3A830BFCA89000E2A0D /* Exceptions for "stickers" folder in "stickers" target */,
+			);
+			path = stickers;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -78,6 +122,7 @@
 				FCE2A36030A6D115000E2A0D /* Learn By Doing */,
 				FCE2A36E30A6D118000E2A0D /* Learn By DoingTests */,
 				FCE2A37830A6D118000E2A0D /* Learn By DoingUITests */,
+				FCE2A3A130BFCA87000E2A0D /* stickers */,
 				FCE2A35F30A6D115000E2A0D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,6 +133,7 @@
 				FCE2A35E30A6D115000E2A0D /* Learn By Doing.app */,
 				FCE2A36B30A6D118000E2A0D /* Learn By DoingTests.xctest */,
 				FCE2A37530A6D118000E2A0D /* Learn By DoingUITests.xctest */,
+				FCE2A3A030BFCA87000E2A0D /* stickers.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -102,10 +148,12 @@
 				FCE2A35A30A6D115000E2A0D /* Sources */,
 				FCE2A35B30A6D115000E2A0D /* Frameworks */,
 				FCE2A35C30A6D115000E2A0D /* Resources */,
+				FCE2A3AC30BFCA89000E2A0D /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				FCE2A3A630BFCA89000E2A0D /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				FCE2A36030A6D115000E2A0D /* Learn By Doing */,
@@ -163,6 +211,26 @@
 			productReference = FCE2A37530A6D118000E2A0D /* Learn By DoingUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		FCE2A39F30BFCA87000E2A0D /* stickers */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FCE2A3A930BFCA89000E2A0D /* Build configuration list for PBXNativeTarget "stickers" */;
+			buildPhases = (
+				FCE2A39E30BFCA87000E2A0D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				FCE2A3A130BFCA87000E2A0D /* stickers */,
+			);
+			name = stickers;
+			packageProductDependencies = (
+			);
+			productName = stickers;
+			productReference = FCE2A3A030BFCA87000E2A0D /* stickers.appex */;
+			productType = "com.apple.product-type.app-extension.messages-sticker-pack";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +252,9 @@
 						CreatedOnToolsVersion = 26.4;
 						TestTargetID = FCE2A35D30A6D115000E2A0D;
 					};
+					FCE2A39F30BFCA87000E2A0D = {
+						CreatedOnToolsVersion = 26.4;
+					};
 				};
 			};
 			buildConfigurationList = FCE2A35930A6D115000E2A0D /* Build configuration list for PBXProject "Learn By Doing" */;
@@ -203,6 +274,7 @@
 				FCE2A35D30A6D115000E2A0D /* Learn By Doing */,
 				FCE2A36A30A6D118000E2A0D /* Learn By DoingTests */,
 				FCE2A37430A6D118000E2A0D /* Learn By DoingUITests */,
+				FCE2A39F30BFCA87000E2A0D /* stickers */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +295,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		FCE2A37330A6D118000E2A0D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FCE2A39E30BFCA87000E2A0D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -265,6 +344,11 @@
 			isa = PBXTargetDependency;
 			target = FCE2A35D30A6D115000E2A0D /* Learn By Doing */;
 			targetProxy = FCE2A37630A6D118000E2A0D /* PBXContainerItemProxy */;
+		};
+		FCE2A3A630BFCA89000E2A0D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FCE2A39F30BFCA87000E2A0D /* stickers */;
+			targetProxy = FCE2A3A530BFCA89000E2A0D /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -542,6 +626,48 @@
 			};
 			name = Release;
 		};
+		FCE2A3AA30BFCA89000E2A0D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H2D8W5LRPY;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = stickers/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Learn by Doing";
+				INFOPLIST_KEY_NSStickerSharingLevel = OS;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dhruvpatel.Learn-By-Doing.stickers";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FCE2A3AB30BFCA89000E2A0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = H2D8W5LRPY;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = stickers/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Learn by Doing";
+				INFOPLIST_KEY_NSStickerSharingLevel = OS;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dhruvpatel.Learn-By-Doing.stickers";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -577,6 +703,15 @@
 			buildConfigurations = (
 				FCE2A38630A6D118000E2A0D /* Debug */,
 				FCE2A38730A6D118000E2A0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FCE2A3A930BFCA89000E2A0D /* Build configuration list for PBXNativeTarget "stickers" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FCE2A3AA30BFCA89000E2A0D /* Debug */,
+				FCE2A3AB30BFCA89000E2A0D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
